@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "name": "Organize Downloads",
+    "type": "organize",
+    "params": {
+      "directory": "C:\\Users\\vivek katariya\\Downloads"
+    },
+    "created": "2026-01-31T15:42:36.728239",
+    "status": "pending"
+  },
+  {
+    "id": 2,
+    "name": "Organize Downloads",
+    "type": "organize",
+    "params": {
+      "directory": "C:\\Users\\vivek katariya\\Downloads"
+    },
+    "created": "2026-01-31T15:45:57.528601",
+    "status": "pending"
+  }
+]

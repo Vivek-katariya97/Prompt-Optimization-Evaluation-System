@@ -1,0 +1,88 @@
+{
+  "summary": {
+    "total_tests": 6,
+    "average_score": 100.0,
+    "passed": 6,
+    "failed": 0
+  },
+  "results": [
+    {
+      "prompt": "Answer this question: What is Python?",
+      "input": "What is Python?",
+      "expected": "Python is a programming language",
+      "actual": "Python is a high-level programming language used for various applications",
+      "score": 100,
+      "feedback": [
+        "Response is relevant",
+        "Factually accurate",
+        "Good consistency"
+      ],
+      "timestamp": "2026-01-31T16:22:34.657455"
+    },
+    {
+      "prompt": "Answer this question: How does ML work?",
+      "input": "How does ML work?",
+      "expected": "ML uses data to learn patterns",
+      "actual": "Machine learning algorithms analyze data to identify patterns and make predictions",
+      "score": 100,
+      "feedback": [
+        "Response is relevant",
+        "Factually accurate",
+        "Good consistency"
+      ],
+      "timestamp": "2026-01-31T16:22:34.657521"
+    },
+    {
+      "prompt": "Please provide a detailed answer to: What is Python?\nBe specific and accurate.",
+      "input": "What is Python?",
+      "expected": "Python is a programming language",
+      "actual": "Python is a high-level programming language used for various applications",
+      "score": 100,
+      "feedback": [
+        "Response is relevant",
+        "Factually accurate",
+        "Good consistency"
+      ],
+      "timestamp": "2026-01-31T16:22:34.657566"
+    },
+    {
+      "prompt": "Please provide a detailed answer to: How does ML work?\nBe specific and accurate.",
+      "input": "How does ML work?",
+      "expected": "ML uses data to learn patterns",
+      "actual": "Machine learning algorithms analyze data to identify patterns and make predictions",
+      "score": 100,
+      "feedback": [
+        "Response is relevant",
+        "Factually accurate",
+        "Good consistency"
+      ],
+      "timestamp": "2026-01-31T16:22:34.657578"
+    },
+    {
+      "prompt": "Question: What is Python?\n\nInstructions:\n1. Read carefully\n2. Provide accurate answer\n3. Be concise",
+      "input": "What is Python?",
+      "expected": "Python is a programming language",
+      "actual": "Python is a high-level programming language used for various applications",
+      "score": 100,
+      "feedback": [
+        "Response is relevant",
+        "Factually accurate",
+        "Good consistency"
+      ],
+      "timestamp": "2026-01-31T16:22:34.657596"
+    },
+    {
+      "prompt": "Question: How does ML work?\n\nInstructions:\n1. Read carefully\n2. Provide accurate answer\n3. Be concise",
+      "input": "How does ML work?",
+      "expected": "ML uses data to learn patterns",
+      "actual": "Machine learning algorithms analyze data to identify patterns and make predictions",
+      "score": 100,
+      "feedback": [
+        "Response is relevant",
+        "Factually accurate",
+        "Good consistency"
+      ],
+      "timestamp": "2026-01-31T16:22:34.657605"
+    }
+  ]
+}
